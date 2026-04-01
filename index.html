@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SpaceTrack - ISS Live 🛰️</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="painel">
+      <header>
+        <h1>Space<span>Track</span></h1>
+        <p>Monitoramento Orbital da ISS ao Vivo</p>
+      </header>
+
+      <main class="radar-box">
+        <div class="dado">
+          <span class="label">LATITUDE</span>
+          <h2 id="tela-lat">Buscando...</h2>
+        </div>
+
+        <div class="dado">
+          <span class="label">LONGITUDE</span>
+          <h2 id="tela-lon">Buscando...</h2>
+        </div>
+
+        <div class="dado">
+          <span class="label">VELOCIDADE</span>
+          <h2 id="tela-vel">0 <span class="unidade">km/h</span></h2>
+        </div>
+      </main>
+
+      <button id="btn-capturar" disabled>Capturar Coordenada Atual</button>
+
+      <section class="diario-bordo">
+        <h3>Diário de Bordo (Coordenadas Salvas)</h3>
+        <ul id="lista-coordenadas"></ul>
+      </section>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
